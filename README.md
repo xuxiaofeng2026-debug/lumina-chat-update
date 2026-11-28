@@ -1,2 +1,4 @@
-# lumina-chat-update
-lumina-chat-update
+聊天室修改版
+已通过原作者授权
+此仓库用于云更新
+请勿下载
