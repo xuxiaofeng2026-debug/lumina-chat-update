@@ -1,7 +1,7 @@
 {
-  "_说明": "放到 xuxiaofeng2026-debug/lumina-chat-update 仓库根目录（默认分支 main）。versionCode 必须大于手机已安装版本；apkUrl 指向 Releases 里实际的附件直链（附件名要与 apkUrl 末尾一致，例如 v1.4/Lumina.apk）。",
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/xuxiaofeng2026-debug/lumina-chat-update/releases/download/v1.4/Lumina.apk",
-  "changelog": "1. 自动签到改为「到指定时间只上传 1 次」：单次闸门 + 写前台账，并发/重复点击/失败都不再重发，不再把服务器打崩\n2. 删掉「连签 N 次」循环，改签到天数走 /checkin_set，只发 1 次请求\n3. 卡片显示「距下次执行 xx（只上传 1 次）」/「今日已上传 1 次」，可核对指定时间是否生效\n4. 新增游客模式：登录界面可选「游客进入 · 离线」，全程不联网进入主界面，数据只存本机"
+  "_说明": "放到 xuxiaofeng2026-debug/lumina-chat-update 仓库根目录（默认分支 main）。versionCode 必须大于手机已安装版本；apkUrl 指向 Releases 里实际的附件直链（附件名要与 apkUrl 末尾一致，例如 v1.9/Lumina.apk）。",
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/xuxiaofeng2026-debug/lumina-chat-update/releases/download/v1.9/Lumina.apk",
+  "changelog": "1. 修复后端密钥泄露：/backup 以前会把整站数据库交给任何登录用户（含所有人的密码哈希与全部 token），现在只给管理员且导出前删掉 password / email 并清空 tokens；data/ 目录三重防护（根 .htaccess 403、data/.htaccess 自适应 Apache 2.4/2.2、0.php 路由再拦一次），db.json 不能再被直接下载\n2. 口令改用 password_hash（bcrypt）+ 常量时间校验，旧 sha256 账号登录成功后自动升级\n3. 新增 AI 刷屏识别：10 秒频率、30 秒重复内容指纹、1 秒连点同一条；命中返回 429 + retryAfter，阶梯处罚 10/30/120 秒，两次以上标记进管理名单\n4. AI 仍可正常注册与登录：JSON 带 {\"ai\":true} 或请求头 X-Lumina-Agent: ai（python/curl/okhttp 等 UA 也会被识别），响应带 ai 与 limits 频率预算\n5. 新增 /ai_policy、/flood_status、/flood_list、/flood_clear；「我 → 更多 → AI 刷屏管理」可看阈值、名单并一键解除\n6. 文件服务 /bin 只允许 data/uploads 下的普通文件名，显式拒绝 .. 与空名；/diag 的用户规模数据只给管理员\n7. 安卓端 versionCode 10；iOS 端无云更新通道，不显示「检查更新」"
 }
