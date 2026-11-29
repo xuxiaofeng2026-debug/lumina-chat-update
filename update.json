@@ -1,8 +1,8 @@
 {
-  "_说明": "放到 xuxiaofeng2026-debug/lumina-chat-update 仓库根目录（默认分支 main）。versionCode 必须大于手机已安装版本；apkUrl 指向 Releases 里实际的附件直链（附件名要与 apkUrl 末尾一致，例如 v2.0.8/Lumina.apk）。",
-  "versionCode": 18,
-  "versionName": "2.0.8",
-  "apkUrl": "https://github.com/xuxiaofeng2026-debug/lumina-chat-update/releases/download/v2.0.8/Lumina.apk",
-  "changelog": "2.0.8（安卓 versionCode 18）—— 两服互通（双服并行）\n1. 两台服务器同时在线：官方（①）登录着的时候，如果第二服务器（②）也存着登录态，会自动同时连上去\n   以前是「切过去才能看那边」，现在两边一起收消息，不用再切来切去\n2. 会话与好友合并显示：第二服务器的联系人在好友页里直接出现，名字后面标「②」，点进去就是那边的聊天\n   官方的好友照旧显示（没有标记）\n3. 发消息自动投递到对端所在的服务器：给标「②」的人发消息，会走第二服务器的 /send，不会发错地方\n4. 我页新增一行「两服互通」，显示第二服务器已连接 / 未登录；未登录时会告诉你怎么登录\n5. 群聊共暂不跨服合并（只做一对一的跨服消息），两服各自的群不受影响\n6. 这个版本服务端不用更换，继续用chool 2.0.6/2.0.7 那份 0.php",
+  "_说明": "放到 xuxiaofeng2026-debug/lumina-chat-update 仓库根目录（默认分支 main）。versionCode 必须大于手机已安装版本；apkUrl 指向 Releases 里实际的附件直链（附件名要与 apkUrl 末尾一致，例如 v2.0.9/Lumina.apk）。",
+  "versionCode": 19,
+  "versionName": "2.0.9",
+  "apkUrl": "https://github.com/xuxiaofeng2026-debug/lumina-chat-update/releases/download/v2.0.9/Lumina.apk",
+  "changelog": "2.0.9（安卓 versionCode 19）—— 双服加好友 + 服务器标签\n1. 两台的服务器都能加好友\n   「添加朋友」页新增服务器切换（① 官方 / ② ON），选②时搜索和加好友都直接打到第二服务器\n   搜索结果里的人也可以直接点「消息」，进的是那台服务器的会话\n2. 好友申请合并显示\n   两台的申请都进「新的朋友」，每条后面标来源；接受/拒绝会按这笔申请所属的服务器发请求\n3. 名字后面标服务器\n   官方的人名字后显示「官方」，第二服务器的人显示「ON」—— 好友列表、聊天页标题、联系人卡、好友申请都标了\n4. 加完好y友立刻刷新：在那台服务器上加好友/接受申请后，会自动重新拉取那台的好友与用户表\n5. 服务端不用换，继续用 2.0.6 那份 0.php",
   "force": false
 }
